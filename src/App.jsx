@@ -1,4 +1,5 @@
 
+import { Suspense } from 'react'
 import './App.css'
 import Countries from './component/countries'
 
@@ -15,7 +16,9 @@ function App() {
   return (
     <>
         
-        <Countries></Countries>
+        <Suspense fallback={<p>Data is loding</p>}>
+          <Countries countriesPromise={countriesPromise}></Countries>
+        </Suspense>
 
      
     </>

@@ -1,0 +1,19 @@
+.country{
+    border: 2px solid gray;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 20px;
+}
+.btn{
+    margin-top: 20px;
+    padding: 10px;
+    background: #d6d5d5;
+    border: none;
+    border-radius: 7px;
+    color: black;
+    margin-right: 10px;
+}
+
+.btn-vi{
+    background-color: rgba(255, 255, 255, 0.329);
+}
