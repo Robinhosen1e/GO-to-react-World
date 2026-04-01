@@ -1,12 +1,21 @@
 
 import './App.css'
+import Countries from './component/countries'
+
+
+const countriesPromise = fetch('https://openapi.programming-hero.com/api/all')
+.then(res => res.json())
+
+
+
 
 function App() {
 
+  
   return (
     <>
         
-          <h1>Get started</h1>
+        <Countries></Countries>
 
      
     </>
